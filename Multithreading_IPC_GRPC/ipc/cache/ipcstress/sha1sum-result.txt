@@ -1,0 +1,10 @@
+2a3b3321b3fe3faf5edbd8819b4558bb6e55b7b0  .//ipcstress/workload3.bin
+f31ed7712f07d01c1be452591d648a9e64265307  .//ipcstress/workload5.bin
+da39a3ee5e6b4b0d3255bfef95601890afd80709  .//ipcstress/workload0.bin
+b3202c3ac988fa805fe2f70d07b875b09cfefd7b  .//ipcstress/workload4.bin
+8fa42e11434c05409bd6cf6f4860c63764bdad71  .//ipcstress/workload8.bin
+a90dd0d33bbceb86479208b83cac5e5c1979ebe9  .//ipcstress/workload6.bin
+98e55f3ec9657c090a6d74ebd357be81363cfc60  .//ipcstress/workload2.bin
+03f563d283555c99a1571b77f4bae874442af36c  .//ipcstress/workload7.bin
+79ab24f1cea6204df5375e89e8c2899537c6b2e9  .//ipcstress/workload9.bin
+b7bed0789b5b619a6c639add7b0faa05067aff0d  .//ipcstress/workload1.bin
